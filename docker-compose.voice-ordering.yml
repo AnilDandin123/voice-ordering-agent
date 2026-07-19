@@ -1,0 +1,18 @@
+services:
+  voice-ordering-web:
+    build: .
+    command: python web_ordering_app.py
+    env_file:
+      - .env
+    environment:
+      PORT: "8091"
+    ports:
+      - "8091:8091"
+    restart: unless-stopped
+
+  voice-ordering-agent:
+    build: .
+    command: python internet_ordering_agent.py start
+    env_file:
+      - .env
+    restart: unless-stopped

@@ -1,0 +1,11 @@
+.env
+.env.cloud
+.git
+.gitignore
+__pycache__
+*.py[cod]
+*.log
+.venv
+venv
+.vscode
+.idea
